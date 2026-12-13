@@ -4,7 +4,7 @@ course: CMPT 479/982
 type: assignment
 blog-ready-status: true
 published: true
-published_url: "https://tailuannguyen.com/posts/cuda-2d-convolution-tiling-and-caching.html"
+published_url: "https://tailuan-nguyen.com/posts/cuda-2d-convolution-tiling-and-caching.html"
 published_date: 2026-12-05
 slug: cuda-2d-convolution-tiling-and-caching
 publish_target: blog

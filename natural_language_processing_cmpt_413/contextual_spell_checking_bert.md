@@ -4,7 +4,7 @@ course: CMPT 413/713
 type: assignment
 blog-ready-status: true
 published: true
-published_url: "https://tailuannguyen.com/posts/contextual-spell-checking-bert.html"
+published_url: "https://tailuan-nguyen.com/posts/contextual-spell-checking-bert.html"
 published_date: 2026-12-05
 slug: contextual-spell-checking-bert
 publish_target: blog

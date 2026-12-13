@@ -4,7 +4,7 @@ course: CMPT 413/713
 type: assignment
 blog-ready-status: true
 published: true
-published_url: "https://tailuannguyen.com/posts/robust-phrasal-chunking-frozen-distilbert.html"
+published_url: "https://tailuan-nguyen.com/posts/robust-phrasal-chunking-frozen-distilbert.html"
 published_date: 2026-12-05
 slug: robust-phrasal-chunking-frozen-distilbert
 publish_target: blog

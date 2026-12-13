@@ -4,7 +4,7 @@ course: CMPT 413/713
 type: assignment
 blog-ready-status: true
 published: true
-published_url: "https://tailuannguyen.com/posts/english-word-segmentation.html"
+published_url: "https://tailuan-nguyen.com/posts/english-word-segmentation.html"
 published_date: 2026-12-05
 slug: english-word-segmentation
 publish_target: blog

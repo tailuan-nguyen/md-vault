@@ -4,7 +4,7 @@ course: CMPT 479/982
 type: project
 blog-ready-status: true
 published: true
-published_url: "https://tailuannguyen.com/posts/gptq-cuda-quantization.html"
+published_url: "https://tailuan-nguyen.com/posts/gptq-cuda-quantization.html"
 published_date: 2026-12-05
 slug: gptq-cuda-quantization
 publish_target: both

@@ -4,7 +4,7 @@ course: CMPT 479/982
 type: assignment
 blog-ready-status: true
 published: true
-published_url: "https://tailuannguyen.com/posts/tiled-and-vectorized-cuda-gemm.html"
+published_url: "https://tailuan-nguyen.com/posts/tiled-and-vectorized-cuda-gemm.html"
 published_date: 2026-12-05
 slug: tiled-and-vectorized-cuda-gemm
 publish_target: blog

@@ -4,7 +4,7 @@ course: CMPT 413/713
 type: assignment
 blog-ready-status: true
 published: true
-published_url: "https://tailuannguyen.com/posts/neural-machine-translation-attention.html"
+published_url: "https://tailuan-nguyen.com/posts/neural-machine-translation-attention.html"
 published_date: 2026-12-05
 slug: neural-machine-translation-attention
 publish_target: blog

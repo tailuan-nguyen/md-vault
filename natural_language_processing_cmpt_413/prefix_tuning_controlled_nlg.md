@@ -4,7 +4,7 @@ course: CMPT 413/713
 type: assignment
 blog-ready-status: true
 published: true
-published_url: "https://tailuannguyen.com/posts/prefix-tuning-controlled-nlg.html"
+published_url: "https://tailuan-nguyen.com/posts/prefix-tuning-controlled-nlg.html"
 published_date: 2026-12-05
 slug: prefix-tuning-controlled-nlg
 publish_target: blog

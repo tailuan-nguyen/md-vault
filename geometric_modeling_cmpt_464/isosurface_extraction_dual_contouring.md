@@ -4,7 +4,7 @@ course: CMPT 464/764
 type: assignment
 blog-ready-status: true
 published: true
-published_url: "https://tailuannguyen.com/posts/isosurface-extraction-dual-contouring.html"
+published_url: "https://tailuan-nguyen.com/posts/isosurface-extraction-dual-contouring.html"
 published_date: 2026-12-05
 slug: isosurface-extraction-dual-contouring
 publish_target: blog
